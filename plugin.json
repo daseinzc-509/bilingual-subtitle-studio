@@ -1,0 +1,15 @@
+{
+  "name": "bilingual-subtitle-studio",
+  "displayName": "双语字幕工坊 (Bilingual Subtitle Studio)",
+  "description": "面向外语长视频与纪录片的离线高精度双语字幕制作与视频合并工作流：涵盖媒体实证排查、防爆显存量化 ASR、静音幻觉清洗、三步专名考证精译、专业缓读合并、抗亮背景 ASS 排版、无损多轨 MKV 软封装及 CFR 硬烧录 MP4。",
+  "version": "1.0.0",
+  "logo": "assets/logo.png",
+  "author": "daseinzc-509",
+  "repository": "https://github.com/daseinzc-509/bilingual-subtitle-studio",
+  "homepage": "https://github.com/daseinzc-509/bilingual-subtitle-studio",
+  "suggestedPrompts": [
+    "帮我把本地这个外语视频精准翻译成中英/中意双语字幕，并输出无损 MKV 和硬字幕 MP4",
+    "用专业缓读算法优化现有字幕时间轴，消除句间闪黑并合并碎片短句",
+    "把外挂双语 ASS 字幕压制成高画质恒定帧率 MP4，并在亮背景上抽帧检验清晰度"
+  ]
+}

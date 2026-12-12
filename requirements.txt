@@ -1,0 +1,10 @@
+# Core offline ASR & word-level alignment dependencies
+# Recommended: Python 3.11 in an isolated Conda/venv environment
+# Note: Install PyTorch matching your CUDA/CPU platform first if using NVIDIA GPU.
+faster-whisper>=1.1.0
+stable-ts>=2.19.0
+silero-vad>=5.1
+
+# Optional dev/test tools (uncomment or install separately):
+# pytest>=8.0
+# ruff>=0.8
